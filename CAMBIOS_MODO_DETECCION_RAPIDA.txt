@@ -1,0 +1,33 @@
+CAMBIOS REALIZADOS - MODO DETECCIÓN RÁPIDA
+
+Problema detectado:
+- La app dependía demasiado de la IA en la nube.
+- La nube es lenta para alertas inmediatas como: "alto, obstáculo delante".
+- El modo automático analizaba con mucha demora.
+- El detector local tenía pocos resultados y umbral alto.
+
+Solución aplicada:
+1. Se mejoró el detector local MediaPipe/EfficientDet:
+   - Umbral bajado de 0.50 a 0.35.
+   - Máximo de resultados aumentado de 3 a 10.
+   - Se agregó cálculo aproximado de cercanía por tamaño del objeto en pantalla.
+   - Se detecta posición: izquierda, derecha o delante.
+
+2. Se mejoró la alerta automática:
+   - Si un objeto aparece grande y centrado, la app dice:
+     "Alto. Obstáculo delante. Detente o gira con cuidado."
+   - Si hay vehículo al frente, dice:
+     "Alto. Vehículo delante. No avances."
+
+3. Se aceleró el modo automático:
+   - Antes el escaneo era lento.
+   - Ahora el ciclo automático solicita análisis local cada 1.2 segundos aproximadamente.
+   - La respuesta se genera apenas llega el resultado del detector.
+
+4. Se amplió el traductor de etiquetas:
+   - persona, silla, mesa, coche, moto, bus, camión, mochila, botella, sofá, cama, semáforo, señal de alto, etc.
+
+Importante:
+- La API de OpenAI debe usarse para preguntas o descripción avanzada.
+- Para obstáculos en tiempo real se usa el detector local del celular, no la IA en nube.
+- Con una sola cámara no se puede medir distancia real exacta; se aproxima por el tamaño del objeto en la imagen.

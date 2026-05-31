@@ -1,0 +1,22 @@
+CAMBIOS REALIZADOS
+
+1. Se creó un backend IA real en vision-backend/server.js.
+2. La app Android ya no llama directamente a OpenAI.
+3. La clave OPENAI_API_KEY debe estar solo en vision-backend/.env.
+4. Android consume el backend mediante VISION_BACKEND_URL en local.properties.
+5. Si el usuario habla una frase no registrada, la app ahora la manda a la IA como pregunta libre.
+6. Se mantuvo la respuesta en formato JSON para que la app pueda leerla en voz alta.
+7. Se eliminó la API key del archivo local.properties entregado.
+
+COMANDOS
+
+Backend:
+cd vision-backend
+npm install
+npm start
+
+Android emulador:
+VISION_BACKEND_URL=http://10.0.2.2:3000/
+
+Android celular físico:
+VISION_BACKEND_URL=http://IP_DE_TU_PC:3000/

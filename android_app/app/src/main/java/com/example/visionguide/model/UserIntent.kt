@@ -1,0 +1,25 @@
+package com.example.visionguide.model
+
+enum class UserIntent {
+    ASK_TIME,
+    ASK_LOCATION,
+    ASK_WEATHER,
+    ASK_SCENE,
+    ASK_WHAT_IS_AHEAD,
+    ASK_CAN_I_MOVE,
+    ASK_FIND_DOOR,
+    ASK_READ_SIGN,
+    ASK_DESCRIBE_SCENE,
+    START_ASSISTANT,
+    STOP_ASSISTANT,
+    ASK_HELP,
+    SAVE_SCENE,
+    CALL_MOM,
+    CALL_DAD,
+    CALL_BROTHER,
+    CALL_HOSPITAL,
+    CALL_POLICE,
+    CALL_DEFAULT_EMERGENCY,
+    ASK_GENERAL_AI,
+    UNKNOWN
+}

@@ -1,0 +1,26 @@
+{
+  "name": "vision-backend",
+  "version": "1.0.0",
+  "description": "Backend profesional para Lulu Eye / VisionGuide con API de inteligencia artificial",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "vision",
+    "assistant",
+    "openai",
+    "accessibility"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

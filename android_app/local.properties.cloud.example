@@ -1,0 +1,19 @@
+# COPIA ESTAS LÍNEAS EN android_app/local.properties CUANDO USES BACKEND EN INTERNET.
+# No pegues /health ni /debug/openai. Solo el dominio base.
+# Correcto:
+# VISION_BACKEND_URL=https://visionguide-backend.onrender.com/
+# Incorrecto:
+# VISION_BACKEND_URL=https://visionguide-backend.onrender.com/health
+
+VISION_BACKEND_URL=https://TU_BACKEND_PUBLICO.onrender.com/
+
+# Contactos de emergencia para comandos por voz.
+EMERGENCY_MOM_PHONE=
+EMERGENCY_DAD_PHONE=
+EMERGENCY_BROTHER_PHONE=
+EMERGENCY_HOSPITAL_PHONE=
+EMERGENCY_POLICE_PHONE=110
+EMERGENCY_DEFAULT_PHONE=
+
+# Nombre exacto del ESP32. Debe coincidir con SerialBT.begin("ESP32_BASTON").
+BLUETOOTH_DEVICE_NAME=ESP32_BASTON
